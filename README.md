@@ -1,33 +1,40 @@
-# Abhishek Vishal
+<div align="center">
 
-**AI Business Development · Automation · Product Prototyping**
+![Abhishek Vishal — AI, business and automation](assets/profile-banner.svg)
 
-I enjoy turning business problems into practical AI-powered workflows, combining a foundation in Computer Science with an MBA in AI for Business Strategy.
+**Building practical AI products at the intersection of technology and business.**
 
----
+</div>
 
-## 🚀 Selected projects
+## 🚀 Featured projects
 
-| Project | Focus | Stage |
-|:--|:--|:--|
-| **Evidence Folio AI** | Legal document review, first-draft assistance and source-grounded reports | Private prototype |
-| **BrokerBook.ai** | Android prototype for buyer registration, site-visit tracking and broker commissions | Private demo |
-| [AI Sales Dashboard](https://github.com/abhishekvishal81-tech/ai-sales-dashboard) | Sales analysis using Python and Excel | Learning project |
-| [Python Learning](https://github.com/abhishekvishal81-tech/python-learning) | Programming foundations and practical exercises | Learning journal |
-| [n8n Automation](https://github.com/abhishekvishal81-tech/n8n-automation) | Workflow automation experiments | Learning project |
+| Project | What it explores | Status |
+| :--- | :--- | :--- |
+| [**Evidence Folio AI**](https://github.com/abhishekvishal81-tech/evidence-folio-ai-showcase) | Indian legal document review, first-draft assistance and multilingual transcription | Public case study · Private prototype |
+| [**BrokerBook.ai**](https://github.com/abhishekvishal81-tech/brokerbook-ai-showcase) | Android brokerage workflow; buyer registration, site visits and commission tracking | Public case study · Private demo |
+| [**AI Sales Dashboard**](https://github.com/abhishekvishal81-tech/ai-sales-dashboard) | Python and Excel sales analytics; rule-based lead scoring | Learning project |
+| [**n8n Automation**](https://github.com/abhishekvishal81-tech/n8n-automation) | MBA capstone: market-entry analysis and financial decision support | Workflow design |
+| [**AI Hiring**](https://github.com/abhishekvishal81-tech/AI-Hiring) | Human-reviewed AI-assisted recruitment | Product concept |
+| [**EasyPark**](https://github.com/abhishekvishal81-tech/easypark-project) | EV charging discovery and slot reservation | Product concept |
+| [**Python Learning**](https://github.com/abhishekvishal81-tech/python-learning) | Practical programming exercises, fundamentals and Flask exploration | Learning journal |
 
-## 🧭 What I'm exploring
+## 🧭 Focus areas
 
-- AI agents and conversational AI for business operations
-- Workflow automation, APIs and integrations
-- Python, data analytics and business intelligence
-- Product strategy, customer discovery and responsible AI
+- **AI and automation:** conversational AI, AI agents, n8n, API integrations and responsible AI
+- **Data and business:** Python, Excel, analytics, customer discovery and business strategy
+- **Product development:** problem discovery, prototypes, workflow design and validation
 
 ## 🎓 Education
 
-- **MBA (AI for Business Strategy)** — Jain University (in progress)
-- **B.Tech, Computer Science & Engineering** — Ranchi University
+- **MBA (AI for Business Strategy)** — Jain University, in progress
+- **B.Tech (Computer Science & Engineering)** — Ranchi University
+
+> I enjoy turning business problems into practical workflows, combining my Computer Science foundation with business strategy.
 
 ---
 
-*Build useful things. Learn continuously. Make technology work for people.*
+<div align="center">
+
+**Build useful things · Learn continuously · Make technology work for people**
+
+</div>
