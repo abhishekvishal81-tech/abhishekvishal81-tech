@@ -1,14 +1,10 @@
 <div align="center">
 
-![Abhishek Vishal — AI, business and automation](assets/profile-banner.svg)
+![Abhishek Vishal | Business Development Executive at TaskVox AI | AI Product Prototyping](assets/profile-banner.svg)
 
-**Business Development Executive at TaskVox AI**
+**MBA (AI for Business Strategy) · B.Tech (Computer Science & Engineering)**
 
-<a href="https://taskvox.in/"><img src="assets/taskvox-logo.svg" alt="TaskVox AI official website icon" width="44" height="44"></a>
-
-**AI product prototyping · Business strategy · Automation**
-
-I explore business problems and build practical prototypes to test new ideas and workflows.
+[TaskVox AI](https://taskvox.in/) · [Featured projects](#-featured-projects)
 
 </div>
 

@@ -1,9 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
-<title id="title">Abhishek Vishal</title><desc id="desc">AI business development, product prototyping, automation and analytics</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111e36"/><stop offset="1" stop-color="#0e3946"/></linearGradient><pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#86b8c3" stroke-opacity=".10"/></pattern></defs>
-<rect width="1200" height="250" rx="22" fill="url(#bg)"/><rect width="1200" height="250" rx="22" fill="url(#grid)"/>
-<path d="M900 0L1200 0L1200 250L1028 250Z" fill="#1b646e" opacity=".24"/>
-<g font-family="system-ui,Segoe UI,Arial,sans-serif"><text x="54" y="48" font-weight="600" letter-spacing="4" font-size="16" fill="#7ce4d7">PERSONAL PORTFOLIO</text><text x="52" y="114" fill="#f4f9fc" font-size="54" font-weight="700">Abhishek Vishal</text><text x="56" y="150" fill="#b9d6dd" font-size="22">AI Business Development  |  Automation  |  Product Prototyping</text>
-<g font-size="16" font-weight="600" fill="#d6f3ee"><rect x="56" y="180" width="158" height="38" rx="19" fill="#174b57"/><text x="76" y="204">AI Workflows</text><rect x="230" y="180" width="180" height="38" rx="19" fill="#174b57"/><text x="250" y="204">Business Strategy</text><rect x="426" y="180" width="158" height="38" rx="19" fill="#174b57"/><text x="446" y="204">Product Design</text></g></g>
-<g fill="#173b48" stroke="#72e4d9" stroke-width="2.5"><circle cx="1018" cy="72" r="14"/><circle cx="1123" cy="118" r="14"/><circle cx="1018" cy="170" r="14"/><circle cx="921" cy="120" r="14"/><path d="M1030 78L1110 111M1110 125L1030 164M1005 164L934 127M934 113L1005 78M934 120H1108" fill="none" opacity=".7"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Abhishek Vishal — Business Development Executive, TaskVox AI</title>
+<desc id="desc">AI product prototyping, business strategy and automation. A personal portfolio focused on discovering problems, building prototypes and validating ideas.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a2f"/><stop offset=".55" stop-color="#173b51"/><stop offset="1" stop-color="#15595a"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#79e8d3"/><stop offset="1" stop-color="#54b9ff"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#c6e8ef" opacity=".065"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+<rect x="36" y="37" width="5" height="225" rx="2.5" fill="url(#accent)"/>
+<path d="M812 18L1182 18V282H812Z" fill="#10283a" opacity=".65"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+  <text x="65" y="58" font-size="15" letter-spacing="3.5" font-weight="600" fill="#81e9da">PERSONAL PORTFOLIO · AI &amp; BUSINESS</text>
+  <text x="62" y="118" fill="#f3f9ff" font-size="53" font-weight="750">Abhishek Vishal</text>
+  <g transform="translate(65 140)"><rect width="36" height="36" rx="10" fill="#5b4eff"/><svg x="5" y="5" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg></g>
+  <text x="113" y="155" font-size="15" letter-spacing="1" fill="#a2cbd5">CURRENT ROLE</text>
+  <text x="113" y="176" fill="#eaf8ff" font-size="21" font-weight="650">Business Development Executive at TaskVox AI</text>
+  <text x="65" y="217" font-size="20" fill="#b9e2e7">AI product prototyping · Business strategy · Automation</text>
+  <text x="65" y="258" font-size="15" fill="#9dc4d1">From business problems to practical, testable AI solutions.</text>
+  <text x="836" y="61" font-size="14" letter-spacing="2.2" font-weight="650" fill="#81e9da">MY APPROACH</text>
+  <path d="M858 92V234" stroke="#7ee2d5" stroke-width="2" opacity=".7"/>
+  <g font-size="17" font-weight="650" fill="#f1f7fa">
+    <circle cx="858" cy="103" r="15" fill="#215a65" stroke="#8aeadc" stroke-width="1.4"/><text x="853" y="109" fill="#d3f8f1" font-size="14">1</text><text x="886" y="108">Discover the problem</text>
+    <circle cx="858" cy="167" r="15" fill="#215a65" stroke="#8aeadc" stroke-width="1.4"/><text x="853" y="173" fill="#d3f8f1" font-size="14">2</text><text x="886" y="172">Build a prototype</text>
+    <circle cx="858" cy="231" r="15" fill="#215a65" stroke="#8aeadc" stroke-width="1.4"/><text x="853" y="237" fill="#d3f8f1" font-size="14">3</text><text x="886" y="236">Validate &amp; improve</text>
+  </g>
+</g>
 </svg>
