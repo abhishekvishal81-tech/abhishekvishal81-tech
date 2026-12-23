@@ -1,6 +1,6 @@
 <div align="center">
 
-![Abhishek Vishal | Business Development Executive at TaskVox AI | AI Product Prototyping](assets/profile-banner.svg)
+![Abhishek Vishal | Business Development Executive at TaskVox AI | AI Product Prototyping](assets/profile-header-v2.svg)
 
 **MBA (AI for Business Strategy) · B.Tech (Computer Science & Engineering)**
 
