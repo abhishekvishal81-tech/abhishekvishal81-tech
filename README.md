@@ -14,11 +14,11 @@
 | :--- | :--- | :--- |
 | [**Evidence Folio AI**](https://github.com/abhishekvishal81-tech/evidence-folio-ai-showcase) | Indian legal document review, first-draft assistance and multilingual transcription | Public case study · Private prototype |
 | [**BrokerBook.ai**](https://github.com/abhishekvishal81-tech/brokerbook-ai-showcase) | Android brokerage workflow; buyer registration, site visits and commission tracking | Public case study · Private demo |
-| [**AI Sales Dashboard**](https://github.com/abhishekvishal81-tech/ai-sales-dashboard) | Python and Excel sales analytics; rule-based lead scoring | Learning project |
-| [**n8n Automation**](https://github.com/abhishekvishal81-tech/n8n-automation) | MBA capstone: market-entry analysis and financial decision support | Workflow design |
-| [**AI Hiring**](https://github.com/abhishekvishal81-tech/AI-Hiring) | Human-reviewed AI-assisted recruitment | Product concept |
-| [**EasyPark**](https://github.com/abhishekvishal81-tech/easypark-project) | EV charging discovery and slot reservation | Product concept |
-| [**Python Learning**](https://github.com/abhishekvishal81-tech/python-learning) | Practical programming exercises, fundamentals and Flask exploration | Learning journal |
+| [**AI Sales Dashboard**](https://github.com/abhishekvishal81-tech/ai-sales-dashboard) | Validated lead scoring, isolated local data and CSV analytics | Runnable prototype; tested |
+| [**n8n Automation**](https://github.com/abhishekvishal81-tech/n8n-automation) | Market-entry scenario lab and interactive n8n financial report | Actual n8n executions verified |
+| [**AI Hiring**](https://github.com/abhishekvishal81-tech/AI-Hiring) | Fictional skill-evidence worksheet and interview prompts | Runnable demo; tested |
+| [**EasyPark**](https://github.com/abhishekvishal81-tech/easypark-project) | Simulated EV slot booking, cancellation and conflict protection | Runnable demo; tested |
+| [**Python Learning**](https://github.com/abhishekvishal81-tech/python-learning) | Python fundamentals and tested standard-library sales analytics CLI | Runnable capstone + learning archive |
 
 ## 🧭 Focus areas
 
